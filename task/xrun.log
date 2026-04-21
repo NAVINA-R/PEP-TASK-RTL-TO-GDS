@@ -1,0 +1,113 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Apr 21, 2026 at 12:52:07 IST
+xrun
+	seq_circuit.v
+	tb_seq.v
+	-access +rwc
+	-gui
+DEFINE mr_add /home/systempep/mr_add
+|
+xrun: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+DEFINE mr_add /home/systempep/mr_add
+|
+xrun: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+DEFINE mr_add /home/systempep/mr_add
+|
+xrun: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+DEFINE mr_add /home/systempep/mr_add
+|
+xrun: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+DEFINE mr_add /home/systempep/mr_add
+|
+xrun: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+Recompiling... reason: file './seq_circuit.v' is newer than expected.
+	expected: Tue Apr 21 12:42:22 2026
+	actual:   Tue Apr 21 12:51:42 2026
+DEFINE mr_add /home/systempep/mr_add
+|
+xrun: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+DEFINE mr_add /home/systempep/mr_add
+|
+xmvlog: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+file: seq_circuit.v
+	module worklib.seq_circuit:v
+		errors: 0, warnings: 0
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+DEFINE mr_add /home/systempep/mr_add
+|
+xrun: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+DEFINE mr_add /home/systempep/mr_add
+|
+xrun: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+DEFINE mr_add /home/systempep/mr_add
+|
+xmelab: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_seq
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+DEFINE mr_add /home/systempep/mr_add
+|
+xmvlog_cg: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+		worklib.seq_circuit:v <0x0abaa329>
+			streams:   3, words:   941
+		worklib.tb_seq:v <0x5faad6fa>
+			streams:   6, words:  3763
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:               3       3
+		Scalar wires:            5       -
+		Vectored wires:          1       -
+		Always blocks:           2       2
+		Initial blocks:          2       2
+		Cont. assignments:       1       3
+		Pseudo assignments:      2       2
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_seq:v
+DEFINE mr_add /home/systempep/mr_add
+|
+xmsim: *W,DLCPTH (/home/systempep/cds.lib,3): cds.lib Invalid path '/home/systempep/mr_add' (cds.lib command ignored).
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_seq.clk tb_seq.q tb_seq.rst
+Created probe 1
+xcelium> run
+Time=0 | q=000
+Time=15000 | q=100
+Time=25000 | q=010
+Time=35000 | q=101
+Time=45000 | q=110
+Time=55000 | q=111
+Time=65000 | q=011
+Time=75000 | q=001
+Time=85000 | q=000
+Time=95000 | q=100
+Time=105000 | q=010
+Time=115000 | q=101
+Time=125000 | q=110
+Time=135000 | q=111
+Time=145000 | q=011
+Time=155000 | q=001
+Time=165000 | q=000
+Time=175000 | q=100
+Time=185000 | q=010
+Time=195000 | q=101
+Time=205000 | q=110
+Simulation complete via $finish(1) at time 210 NS + 0
+./tb_seq.v:23     #200 $finish;
+xcelium> ^C
+xcelium> exit
+...Regained control from SimVision
+-------------------------------------
+TOOL:	xrun(64)	22.09-s003: Exiting on Apr 21, 2026 at 13:34:44 IST  (total: 00:42:37)

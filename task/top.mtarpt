@@ -1,0 +1,103 @@
+VERSION {1.0}
+PTDEF {instance} {pin} {cell} {edge} {clock_edge} {clock} {phase}
+BANNER
+  {Module} {seq_circuit}
+  {Timing} {EARLY}
+  {Slew Propagation} {WORST}
+  {Operating Condition} {fast}
+  {PVT Mode} {max}
+  {Tree Type} {worst_case}
+  {Process} {1.000}
+  {Voltage} {1.100}
+  {Temperature} {0.000}
+  {time unit} {1.000 ns}
+  {capacitance unit} {1.000 pF}
+  {resistance unit} {1.000 kOhm}
+  {TOOL} {v21.15-s110_1 ((64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64))}
+  {DATE} {April 21, 2026}
+END_BANNER
+PATH 1
+  VIEW  wc
+  CHECK_TYPE {Hold Check}
+  REF {q_reg[1]} {CK}
+  ENDPT {q_reg[1]} {D} {DFFRHQX2} {v} {leading} {clk} {clk(C)(P)(wc)*}
+  BEGINPT {q_reg[2]} {Q} {DFFRHQX2} {v} {leading} {clk} {clk(D)(P)(wc)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.067}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.010}
+    {=} {Required Time} {0.077}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.732}
+    {} {Slack Time} {0.655}
+  END_SLK_CLC
+  SLK 0.655
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.100} {0.006} {0.000} {-0.655} {} {3} {(0.00, 10.01) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.100} {0.006} {0.000} {-0.655} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {q_reg[2]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.732} {0.000} {0.550} {} {0.732} {0.077} {} {3} {(8.27, 12.62) (7.69, 12.33)} 
+    NET {} {} {} {} {} {q[2]} {} {0.001} {0.000} {0.550} {0.156} {0.732} {0.077} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.100} {0.006} {0.000} {0.655} {} {3} {(0.00, 10.01) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.100} {0.006} {0.000} {0.655} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 1
+PATH 2
+  VIEW  wc
+  CHECK_TYPE {Hold Check}
+  REF {q_reg[0]} {CK}
+  ENDPT {q_reg[0]} {D} {DFFRHQX2} {v} {leading} {clk} {clk(C)(P)(wc)*}
+  BEGINPT {q_reg[1]} {Q} {DFFRHQX2} {v} {leading} {clk} {clk(D)(P)(wc)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.067}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.010}
+    {=} {Required Time} {0.077}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.734}
+    {} {Slack Time} {0.657}
+  END_SLK_CLC
+  SLK 0.657
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.100} {0.006} {0.000} {-0.657} {} {3} {(0.00, 10.01) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.100} {0.006} {0.000} {-0.657} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {q_reg[1]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.734} {0.000} {0.553} {} {0.734} {0.077} {} {3} {(8.55, 7.40) (7.98, 7.11)} 
+    NET {} {} {} {} {} {q[1]} {} {0.001} {0.000} {0.553} {0.157} {0.734} {0.077} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.100} {0.006} {0.000} {0.657} {} {3} {(0.00, 10.01) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.100} {0.006} {0.000} {0.657} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 2
+
